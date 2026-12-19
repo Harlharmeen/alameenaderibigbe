@@ -105,7 +105,7 @@ export const brandAssetKits: BrandAssetKit[] = [
     offerBadge: 'End-of-Year Client Appreciation Offer',
     offerNote:
       'Discounted from ₦100,000 to ₦60,000 as an end-of-year appreciation offer for Cellowatt ahead of the new year.',
-    selarUrl: '', // TODO: Paste live Selar product checkout URL for Cellowatt Marketing Asset Kit
+    selarUrl: 'https://selar.com/cellowattmarketingassetkit',
     heroImage: '/brand-asset-kits/cellowatt/CELLOWATT_HERO_COMPOSITE_PREVIEW.jpg',
     heroAlt:
       'Composed preview of three Cellowatt Marketing Asset Kit graphics including Solar Buying Guide, Different Energy Needs, and Complete Solar Consultation',
@@ -508,7 +508,7 @@ export const brandAssetKits: BrandAssetKit[] = [
     offerBadge: 'End-of-Year Client Appreciation Offer',
     offerNote:
       'Discounted from ₦100,000 to ₦60,000 as an end-of-year appreciation offer for GREY ahead of the new year.',
-    selarUrl: '', // TODO: Paste live Selar product checkout URL for GREY Marketing Asset Kit
+    selarUrl: 'https://selar.com/GREY-Marketing-Asset-Kit',
     heroImage: '/brand-asset-kits/grey/GREY_HERO_COMPOSITE_PREVIEW.jpg',
     heroAlt:
       'Composed preview of GREY Marketing Asset Kit graphics including Cleaner Safer Space, Pantry Pest Warning, and Meet the Pest Control Process',
