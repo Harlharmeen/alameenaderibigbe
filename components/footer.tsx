@@ -7,9 +7,10 @@ export default function Footer(){
         <p className="font-extrabold tracking-[-.04em]">Al-ameen Aderibigbe<span className="text-[color:var(--accent)]">.</span></p>
         <p className="mt-2 max-w-sm text-xs leading-5 text-[color:var(--muted)]">Brand Identity & Product Designer creating clear identities and useful digital experiences.</p>
       </div>
-      <div className="flex gap-5 text-xs text-[color:var(--muted)]">
+      <div className="flex flex-wrap gap-5 text-xs text-[color:var(--muted)]">
         <Link href="/about">About</Link>
         <Link href="/projects">Projects</Link>
+        <Link href="/brand-asset-kits">Brand Asset Kits</Link>
         <Link href="/blog">Blog</Link>
         <a href="#contact">Work with me</a>
       </div>

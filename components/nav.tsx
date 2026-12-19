@@ -106,7 +106,8 @@ export default function Nav() {
           className="
             hidden
             items-center
-            gap-7
+            gap-6
+            lg:gap-7
             md:flex
           "
           aria-label="Main navigation"
@@ -114,7 +115,7 @@ export default function Nav() {
 
           <Link
             href="/"
-            className="nav-link"
+            className="nav-link whitespace-nowrap"
           >
             Home
           </Link>
@@ -122,7 +123,7 @@ export default function Nav() {
 
           <Link
             href="/about"
-            className="nav-link"
+            className="nav-link whitespace-nowrap"
           >
             About
           </Link>
@@ -130,15 +131,23 @@ export default function Nav() {
 
           <Link
             href="/projects"
-            className="nav-link"
+            className="nav-link whitespace-nowrap"
           >
             Projects
           </Link>
 
 
           <Link
+            href="/brand-asset-kits"
+            className="nav-link whitespace-nowrap"
+          >
+            Brand Asset Kits
+          </Link>
+
+
+          <Link
             href="/blog"
-            className="nav-link"
+            className="nav-link whitespace-nowrap"
           >
             Blog
           </Link>
@@ -298,6 +307,19 @@ export default function Nav() {
             className="mobile-nav-link"
           >
             Projects
+          </Link>
+
+
+          {/* =================================================
+              BRAND ASSET KITS
+          ================================================= */}
+
+          <Link
+            href="/brand-asset-kits"
+            onClick={closeMenu}
+            className="mobile-nav-link"
+          >
+            Brand Asset Kits
           </Link>
 
 
